@@ -1,0 +1,40 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data words;
+4            length word $ 5;
+5            input word;
+6            datalines;
+11         ;
+12         run;
+NOTE: DATA WORK.WORDS
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: The data set WORK.WORDS has 4 observations and 1 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+13         data allowed_words;
+14           set words;
+15         run;
+NOTE: DATA WORK.ALLOWED_WORDS
+
+
+NOTE: There were 4 observations read from the data set WORK.WORDS.
+NOTE: The data set WORK.ALLOWED_WORDS has 4 observations and 1 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+16
+17         options nosource;
+NOTE: DATA _null_
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+wordcount=       4 execcnt=0 endf=0
+A1=A C1=black CLR11=gray
+#6 @16 RES11 1 attr=REV_VIDEO color=gray PROTECT=YES #6 @18 RES12 1 attr=REV_VIDEO color=gray PROTECT=YES #6 @20 RES13 1 attr=REV_VIDEO color=gray PROTECT=YES #6 @22 RES14 1 attr=REV_VIDEO color=gray PROTECT=YES #6 @24 RES15 1 attr=REV_VIDEO color=gray PROTECT=YES
+#15 @12 Q attr=REV_VIDEO color=black PROTECT=YES#15 @14 W attr=REV_VIDEO color=black PROTECT=YES#15 @16 E attr=REV_VIDEO color=black PROTECT=YES#15 @18 R attr=REV_VIDEO color=black PROTECT=YES#15 @20 T attr=REV_VIDEO color=black PROTECT=YES#15 @22 Y attr=REV_VIDEO color=black PROTECT=YES#15 @24 U attr=REV_VIDEO color=black PROTECT=YES#15 @26 I attr=REV_VIDEO color=black PROTECT=YES#15 @28 O attr=REV_VIDEO color=black PROTECT=YES#15 @30 P attr=REV_VIDEO color=black PROTECT=YES

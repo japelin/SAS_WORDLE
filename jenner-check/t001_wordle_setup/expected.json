@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-07T05:38:13.701283Z",
+  "_captured_run_id": "r_83348fbc56b54b0893faee78818b33ed",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "wordcount=       4 execcnt=0 endf=0",
+    "A1=A C1=black CLR11=gray",
+    "The data set WORK.WORDS has 4 observations and 1 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
